@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>逃逸速度 · 普通小恐龙</title>
+<style>
+*{box-sizing:border-box} body,html{margin:0;background:#060e25;color:#fff;font:20px "Microsoft YaHei",sans-serif;touch-action:none;overflow:hidden;height:100%;user-select:none}
+body{display:grid;place-items:center}canvas{width:min(100vw,177.77778vh);height:auto;max-height:100vh;display:block;outline:none}
+#status{position:absolute;text-align:center;pointer-events:none}#touch{display:none;position:absolute;bottom:1vh;width:100%;justify-content:space-around;pointer-events:none}
+button{background:#0c1633d9;color:white;font-size:clamp(15px,3vw,30px);border:2px solid #fff9;border-radius:.7em;padding:.4em .95em;pointer-events:auto;touch-action:none}
+button:active{background:#ad1929}
+@media(pointer:coarse){body.live #touch{display:flex}}
+</style></head>
+<body>
+<canvas id="game" width="1920" height="1080" tabindex="0" aria-label="逃逸速度。回车开始，空格跳跃，方向下下趴，Shift 冲刺。"></canvas>
+<div id="status">正在装配喷气背包…</div>
+<div id="touch"><button data-k="down">下趴</button><button data-k="pause">暂停</button><button data-k="dash">冲刺</button><button data-k="jump">跳跃</button></div>
+<script src="flight.js"></script><script src="world.js"></script><script src="pilot.js"></script><script src="boss.js"></script><script src="chase.js"></script><script src="cinema.js"></script><script src="hud.js"></script><script src="main.js"></script></body></html>
