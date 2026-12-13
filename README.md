@@ -1,6 +1,6 @@
 # 逃逸速度 · Escape Velocity
 
-**[在线试玩](https://tuvefou.github.io/escape-velocity/)**　·　[下载完整源码](https://github.com/tuvefou/escape-velocity/archive/refs/heads/main.zip)
+**[在线试玩](https://rawcdn.githack.com/tuvefou/escape-velocity/20ebed358b8287af4d60c68f1cbdf200de8a89ae/index.html)**　·　[下载完整源码](https://github.com/tuvefou/escape-velocity/archive/refs/heads/main.zip)
 
 四年前，大一期中项目里的小恐龙偷走了喷气背包。那时按下 ↓，它只会变小。现在它终于学会贴地滑行了。
 
@@ -9,6 +9,8 @@
 ![星环终局中贴地躲过追猎者的光束](preview/night.jpg)
 
 ## 开始游戏
+
+点上方 **在线试玩**。如果 rawgit.hack 显示外部内容提示，确认地址属于本仓库的固定版本后点 **Open the page**。游戏无需登录。建议使用电脑浏览器，加载完成后按 **Enter**。
 
 在仓库首页选择 **Code → Download ZIP**，解压后用桌面浏览器打开 **index.html**，按 **Enter** 开始。无需安装依赖，也能离线游玩。想先看一遍完整路线，在标题画面按 **A**。
 
